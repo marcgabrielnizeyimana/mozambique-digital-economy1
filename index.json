@@ -1,0 +1,180 @@
+{
+ "heads": [
+  "Executive summary",
+  "1. Study design, evidence base and reading guide",
+  "1.1 Purpose and structure",
+  "1.2 Data and files",
+  "1.3 Tools and method",
+  "1.4 How strong is the evidence for each finding?",
+  "1.5 Reading guide",
+  "2. The data at a glance",
+  "3. Findings by area",
+  "(a) Internet adoption",
+  "(b) Acceleration across periods",
+  "(c) The mobile boom and fall",
+  "(d) Depth of connectivity",
+  "(e) Income per person",
+  "(f) Connectivity and income",
+  "(g) Electricity access",
+  "(h) A data-quality flag",
+  "4. Triangulation: SQL against Excel",
+  "5. What the numbers mean",
+  "6. Integrated assessment by indicator",
+  "7. Recommendations and implications",
+  "8. Limitations, data reconciliation and next steps",
+  "Annex A: Full dataset",
+  "Annex B: Statistical and technical notes",
+  "Annex C: SQL query catalogue",
+  "Annex D: Excel workbook map",
+  "Annex E: Reconciliation and data notes"
+ ],
+ "tables": [
+  {
+   "n": 1,
+   "label": "Table 1",
+   "title": "Study at a glance"
+  },
+  {
+   "n": 2,
+   "label": "Table 2",
+   "title": "Files and tables in the study"
+  },
+  {
+   "n": 3,
+   "label": "Table 3",
+   "title": "Indicators and units"
+  },
+  {
+   "n": 4,
+   "label": "Table 4",
+   "title": "Evidence by finding area"
+  },
+  {
+   "n": 5,
+   "label": "Table 5",
+   "title": "Snapshot of key indicators, selected years"
+  },
+  {
+   "n": 6,
+   "label": "Table 6",
+   "title": "The five largest yearly gains in internet users per 100 people"
+  },
+  {
+   "n": 7,
+   "label": "Table 7",
+   "title": "Comparison of three periods"
+  },
+  {
+   "n": 8,
+   "label": "Table 8",
+   "title": "Yearly gain and three-year moving average, 2017 to 2024"
+  },
+  {
+   "n": 9,
+   "label": "Table 9",
+   "title": "Years in which mobile subscriptions per 100 people fell"
+  },
+  {
+   "n": 10,
+   "label": "Table 10",
+   "title": "Internet users per 100 relative to mobile subscriptions per 100"
+  },
+  {
+   "n": 11,
+   "label": "Table 11",
+   "title": "Years in which GDP per capita declined"
+  },
+  {
+   "n": 12,
+   "label": "Table 12",
+   "title": "Pearson correlations computed in SQL"
+  },
+  {
+   "n": 13,
+   "label": "Table 13",
+   "title": "Electricity access, internet use and income, 2017 to 2024"
+  },
+  {
+   "n": 14,
+   "label": "Table 14",
+   "title": "Years with an internet gain of exactly 0.5 points"
+  },
+  {
+   "n": 15,
+   "label": "Table 15",
+   "title": "Cross-check of key metrics, SQL against Excel"
+  },
+  {
+   "n": 16,
+   "label": "Table 16",
+   "title": "Integrated assessment by indicator"
+  },
+  {
+   "n": 17,
+   "label": "Table 17",
+   "title": "Indicators by year, 2000 to 2024"
+  },
+  {
+   "n": 18,
+   "label": "Table 18",
+   "title": "The eleven analysis queries"
+  },
+  {
+   "n": 19,
+   "label": "Table 19",
+   "title": "Sheets of the Excel workbook"
+  },
+  {
+   "n": 20,
+   "label": "Table 20",
+   "title": "Reconciliation of figures"
+  }
+ ],
+ "figures": [
+  {
+   "n": 1,
+   "label": "Figure 1",
+   "title": "Internet use and mobile subscriptions per 100 people, 2000 to 2024"
+  },
+  {
+   "n": 2,
+   "label": "Figure 2",
+   "title": "Compound annual growth rate of internet use, GDP, population and GDP per capita, 2010 to 2024"
+  },
+  {
+   "n": 3,
+   "label": "Figure 3",
+   "title": "Yearly gain in internet users per 100 people"
+  },
+  {
+   "n": 4,
+   "label": "Figure 4",
+   "title": "Average yearly gain in internet users per 100 people, by period"
+  },
+  {
+   "n": 5,
+   "label": "Figure 5",
+   "title": "Yearly change in GDP per capita, orange bars mark declines"
+  },
+  {
+   "n": 6,
+   "label": "Figure 6",
+   "title": "GDP per capita, 2000 to 2024"
+  },
+  {
+   "n": 7,
+   "label": "Figure 7",
+   "title": "Correlations between connectivity and income"
+  },
+  {
+   "n": 8,
+   "label": "Figure 8",
+   "title": "Internet use against GDP per capita, 25 yearly observations"
+  },
+  {
+   "n": 9,
+   "label": "Figure 9",
+   "title": "Electricity access and people without electricity, 2017 to 2024"
+  }
+ ]
+}
