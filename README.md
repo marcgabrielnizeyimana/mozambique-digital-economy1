@@ -58,27 +58,27 @@
 ## 📊 Charts
 
 ### Internet vs mobile: a boom, a collapse, and a slower climb
-![Internet vs mobile](charts/01_internet_vs_mobile.png)
+![Internet vs mobile](main/01_internet_vs_mobile.png)
 
 ### Yearly internet gains: adoption is speeding up
-![Yearly internet gains](charts/03_internet_yearly_gain.png)
+![Yearly internet gains](main/03_internet_yearly_gain.png)
 
 ### Growth rates: internet users outpaced everything else
-![CAGR comparison](charts/06_cagr_comparison.png)
+![CAGR comparison](main/06_cagr_comparison.png)
 
 ### Three periods compared
-![Period comparison](charts/08_period_comparison.png)
+![Period comparison](main/08_period_comparison.png)
 
 ### GDP per capita: doubled, with deep shocks
-![GDP per capita](charts/02_gdp_per_capita.png)
-![GDP per capita growth](charts/07_gdp_per_capita_growth.png)
+![GDP per capita](main/02_gdp_per_capita.png)
+![GDP per capita growth](main/07_gdp_per_capita_growth.png)
 
 ### Internet use vs income
-![Internet vs GDP per capita](charts/04_internet_vs_gdp_per_capita.png)
-![Correlations](charts/09_correlations.png)
+![Internet vs GDP per capita](main/04_internet_vs_gdp_per_capita.png)
+![Correlations](main/09_correlations.png)
 
 ### Electricity access
-![Electricity access](charts/05_electricity_access.png)
+![Electricity access](main/05_electricity_access.png)
 
 ---
 
